@@ -1,0 +1,12 @@
+{
+  "name": "projekt-experte-marktplatz",
+  "description": "Hilft Einsteigern, Claude Code Projects sauber anzulegen und zu verbessern (Deutsch).",
+  "owner": { "name": "Kevin" },
+  "plugins": [
+    {
+      "name": "projekt-experte",
+      "source": "./plugins/projekt-experte",
+      "description": "Hilft dir bei Claude Code Projects: anlegen, einrichten, verbessern, Tokens sparen."
+    }
+  ]
+}

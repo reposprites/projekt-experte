@@ -1,0 +1,8 @@
+{
+  "name": "projekt-experte",
+  "description": "Hilft dir bei Claude Code Projects: anlegen, einrichten, verbessern, Tokens sparen. Beschreibe dein Vorhaben in einfachen Worten.",
+  "author": {
+    "name": "Kevin"
+  },
+  "license": "LicenseRef-PolyForm-Internal-Use-1.0.0"
+}
